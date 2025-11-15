@@ -1,0 +1,143 @@
+@font-face {
+  font-family: "BismillahScript";
+  src: url(font/arabic\ .ttf);
+}
+.p {
+  font-family: arabic;
+}
+
+:root {
+  --primary: #1e3a8a;
+  --accent: #047857;
+  --text: #111827;
+  --muted: #6b7280;
+  --red: #b91c1c;
+  --bg: #f9fafb;
+  --note-bg: #fee2e2;
+  --note-border: #fca5a5;
+  --quote-bg: #dbeafe;
+  --quote-border: #3b82f6;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}
+
+header {
+  background-color: var(--quote-bg);
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-family: "Merriweather", serif;
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 24px;
+}
+
+header .subtitle {
+  color: var(--muted);
+  font-style: italic;
+  font-size: 1rem;
+}
+
+.main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem 3rem 1rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+article h3 {
+  color: var(--primary);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.box {
+  background-color: var(--bg);
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+article p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+blockquote {
+  background: var(--quote-bg);
+  border-left: 4px solid var(--quote-border);
+  color: var(--primary);
+  font-style: italic;
+  margin: 1.5rem 0;
+  padding: 1rem 1.5rem;
+  border-radius: 6px;
+}
+
+.note {
+  background: var(--note-bg);
+  border-left: 4px solid var(--note-border);
+  color: var(--red);
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  margin: 1.2rem 0;
+  font-size: 0.95rem;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.signature {
+  font-family: "BismillahScript", cursive;
+  font-size: 22px;
+  color: #b91c1c;
+  text-align: right;
+}
+
+.text-line {
+  background-color: var(--bg, #dbeafe);
+  text-align: center;
+  padding: 1rem 0;
+  color: #374151;
+  font-size: 0.9rem;
+  border-top: 2px solid #bfdbfe;
+}
+
+.footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-top: 3rem;
+}
+
+
+/* nah van lupin semua cerita yg ana ceritai ane juga enga percya 
+kalo ente percaya itu ceritanya???
+jangan pernah menganggap diri sen diri sampah!!!
+kecuali kalo emang udah di cap */
